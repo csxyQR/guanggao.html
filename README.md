@@ -1,2 +1,48 @@
-# guanggao.html
-lab7,8
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>lab8</title>
+    <link href="index.css" rel="stylesheet"type="text/css">
+    <link href="guanggao.css" rel="stylesheet"type="text/css">
+</head>
+<body>
+    <div class="content main">
+        <div class="pic">
+            <img src="image\pic2.PNG">
+        </div>
+        <div class="pic">
+            <img src="image\pic2-1.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-2.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-3.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-4.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-5.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-6.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-7.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+        <div class="pic">
+            <img src="image\pic2-8.png">
+            <p>小米10</p><p>骁龙865/1亿像素相机</p><p>3999元起</p>
+        </div>
+    </div>
+</body>
+</html>
